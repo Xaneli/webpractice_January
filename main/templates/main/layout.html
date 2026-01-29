@@ -8,6 +8,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="stylesheet" href="{% static 'main/css/bootstrap.min.css' %}">
     <link rel="stylesheet" href="{% static 'main/css/main.css' %}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css" integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
     <title>{% block title %}{% endblock %}</title>
 </head>
     <body>
@@ -16,9 +17,9 @@
             <span class="logo">Xaneli</span>
             <h3>Навигация</h3>
             <ul>
-                <a href="{% url 'home' %}"><li>Главная</li></a>
-                <a href="{% url 'about' %}"><li>Про нас</li></a>
-                <a href=""><li>Контакты</li></a>
+                <li><a href="{% url 'home' %}"><i class="fa-regular fa-house"></i>Главная</a></li>
+                <li><a href="{% url 'about' %}"><i class="fa-regular fa-address-card"></i>Про нас</a></li>
+                <li><a href=""><i class="fa-regular fa-address-book"></i>Контакты</a></li>
             </ul>
         </aside>
         <main>
